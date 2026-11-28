@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24621774.svg)](https://doi.org/10.5281/zenodo.24621774)
 # sleep-TyG-age-modelling
 Analysis code for age modelling, sleep duration and TyG index in Chinese children and adolescents
 # Sleep duration, TyG index, and age modelling
