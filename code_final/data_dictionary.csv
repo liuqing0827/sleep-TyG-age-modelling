@@ -1,0 +1,32 @@
+variable,label,type,unit_or_levels,source
+id,Participant identifier,character,de-identified,raw
+age,Age at examination,integer,years,raw
+sex,Sex,categorical,Male/Female,raw
+region,Province,categorical,15/32/37/44/52,raw
+weekday_sleep,Weekday sleep duration,continuous,hours,derived
+weekend_sleep,Weekend sleep duration,continuous,hours,derived
+average_sleep,Average daily sleep duration,continuous,hours,derived
+MVPA,Moderate-to-vigorous physical activity,continuous,minutes per day,raw
+birth_weight,Birth weight,continuous,grams,raw
+height,Height,continuous,cm,raw
+weight,Weight,continuous,kg,raw
+bmi,Body mass index,continuous,kg/m2,raw
+waist,Waist circumference,continuous,cm,raw
+sbp,Systolic blood pressure,continuous,mmHg,raw
+dbp,Diastolic blood pressure,continuous,mmHg,raw
+fasting_glucose,Fasting blood glucose,continuous,mmol/L,raw
+tg,Triglycerides,continuous,mmol/L,raw
+hdl_c,High-density lipoprotein cholesterol,continuous,mmol/L,raw
+ldl_c,Low-density lipoprotein cholesterol,continuous,mmol/L,raw
+TyG,Triglyceride-glucose index,continuous,ln[(TG mg/dL x glucose mg/dL)/2],derived
+father_edu,Paternal education,categorical,Low/Medium/High,derived
+mother_edu,Maternal education,categorical,Low/Medium/High,derived
+passive_smoking,Passive smoking exposure,categorical,Yes/No,raw
+income,Annual household income,continuous,yuan per year,raw
+sleep_onset,Difficulty falling asleep,categorical,1/2/3,raw
+snoring,Snoring,categorical,1/2/3,raw
+unrefreshed,Unrefreshed on waking,categorical,1/2/3,raw
+nap_wd_min,Weekday nap duration,continuous,minutes,raw
+nap_we_min,Weekend nap duration,continuous,minutes,raw
+county,County code,character,first 6 digits of id,derived
+school,School/unit code,character,first 9 digits of id,derived
